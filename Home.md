@@ -127,4 +127,6 @@ Rendez vous sur `Firewall -> NAT -> Port Forward` cliquez sur **+** pour ajouter
 * Destination port range : **<Port assigné par AirVPN plus tôt>**  
 * Redirect target IP : L'adresse IP LAN qui exécute qBittorrent par exemple et qui est aussi inclus dans l'alias, cependant veuillez utiliser l'adresse IP et non l'alias, car une seul IP peut recevoir les paquets et non la liste de tout ceux qui sont dans votre alias.  
 
-Save and Apply!
+Save and Apply!  
+  
+N'oubliez pas d'ajuster votre port de qBittorrent à ce que AirVPN vous a assigné. Dans le cas d'un autre service il serait possible de garder le port de AirVPN, exemple 60222 et dans OPNsense lors de la création du port forward de rediriger de port "externe" vers un port différent à l'interne exemple 8096. Cependant pour les torrents il ne faut pas faire ça, car le client de torrent doit connaitre le port externe qui sera utilisé pour bien s'annoncer aux traqueurs.
