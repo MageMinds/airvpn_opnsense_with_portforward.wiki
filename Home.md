@@ -46,6 +46,18 @@ Mon OPNsense est en anglais, deal with it!
 Rendez vous sur `VPN -> WireGuard -> Instances`  
 Cliquez sur le **+** pour ajouter une nouvelle instance  
 Vous allez renseigner les réglages suivants:
-* Name (1)
-* Private key (2) ; que vous récupérez de votre fichier conf téléchargé plus tôt
-* Tunnel address (3) ; que vous récupérez de votre fichier dans la section `[Interface]`
+* Name
+* Private key : que vous récupérez de votre fichier conf téléchargé plus tôt
+* Tunnel address : que vous récupérez de votre fichier dans la section `[Interface]`
+* **Activez DISABLE ROUTES**, nous allons gérer le routage manuellement plus tard
+* **Activez DISABLE ROUTES**
+![Création Instance Wireguard](https://github.com/user-attachments/assets/d2cf2f0e-515e-404c-a460-f2be39acda45)
+## Création d'un peer wireguard
+Pas mal de chose à faire ici, voire l'image c'est juste du copier coller que vous devez faire  
+N'oubliez pas de choisir l'instance créée plus tôt pour associer votre peer à cet instance.
+![Création du peer Wireguard](https://github.com/user-attachments/assets/06eb4d76-3e6a-4fe0-9e7a-d2dceec55aa4)
+
+Cliquez enfin sur **Apply** dans OPNsense pour appliquer la nouvelle config Wireguard, dès maintenant vous devriez voir dans `VPN -> WireGuard -> Status` que votre instance et votre peer sont en vert.  J'ai plusieurs instance c'est pourquoi vous voyez wg7 sur ma capture ci-bas, mais le numéro wgX n'est pas important.    
+![alt](https://github.com/user-attachments/assets/cb1edb07-b373-46b6-963d-a33d75891acf)
+
+
